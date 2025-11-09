@@ -10,17 +10,17 @@ const Projects = () => {
     const projectsData = [
         {
             image: project1Image,
-            title: 'E-commerce Platform',
-            description: 'A modern e-commerce site built with React, featuring product filtering, a shopping cart, and a responsive design.',
+            title: 'Meme Generator',
+            description: 'A modern meme generator built with React, allowing users to create and modify memes easily.',
             tags: ['React', 'Tailwind CSS', 'Vite'],
             liveUrl: '#',
             repoUrl: '#',
         },
         {
             image: project2Image,
-            title: 'Data Dashboard',
-            description: 'An analytics dashboard that visualizes data from a live API, built with Chart.js and React.',
-            tags: ['JavaScript', 'REST API', 'Chart.js'],
+            title: 'Assembly Engame',
+            description: 'A fast, clever guessing game where the player must discover a hidden word in up to 8 attempts. For each incorrect guess, one of the game’s available languages is removed from view',
+            tags: ['JavaScript', 'CSS', 'React'],
             liveUrl: '#',
             repoUrl: '#',
         },

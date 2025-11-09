@@ -1,17 +1,14 @@
 import React from 'react';
-import { useScroll } from '../hooks/useScrolls.js';
 import { TypeAnimation } from 'react-type-animation';
+import AnimatedBlobBackground from './AnimatedBlobBackground.jsx'; // Import the background
 
 const Hero = () => {
     return (
-        <section id="hero" className="h-screen flex items-center justify-center text-center bg-gray-100 dark:bg-gray-900">
-            <div 
-                className="absolute top-0 left-0 w-full h-full bg-cover bg-center bg-fixed"
-                style={{ 
-                    backgroundImage: `url('/path/to/your/background-image.jpg')`,
-                    transform: `translateY(${scrollY * 0.3}px)` // Apply parallax
-                }}
-            ></div>
+        <section id="hero" className="relative h-screen flex items-center justify-center text-center bg-gray-100 dark:bg-gray-900 overflow-hidden">
+            {/* Animated Background */}
+            <AnimatedBlobBackground />
+
+            {/* Hero Content */}
             <div className="relative z-10 p-8">
                 <h1 className="text-4xl md:text-6xl font-bold text-gray-900 dark:text-white mb-4">
                     Mukund Rungta
@@ -29,7 +26,7 @@ const Hero = () => {
                     repeat={Infinity}
                 />
 
-                <div className="mt-8">
+                <div className="mt-8 flex justify-center">
                     <a 
                         href="#projects" 
                         className="bg-cyan-500 text-white font-bold py-3 px-6 rounded-lg hover:bg-cyan-600 transition-all duration-300 transform hover:scale-105"
